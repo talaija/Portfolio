@@ -19,7 +19,9 @@
 h2, p {
   margin: 10px;
 }
-
+h3, p {
+margin: 10px;
+}
 ul {
   list-style-type: none;
   margin: 0;
@@ -49,6 +51,22 @@ img {
 h1 {
 text-align: center;
 }
+* {
+  box-sizing: border-box;
+}
+
+.column {
+  float: left;
+  width: 30%;
+  padding: 5px;
+}
+
+/* Clearfix (clear floats) */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
 </style>
     </head>
     <body>
@@ -65,31 +83,135 @@ text-align: center;
         <!-- CONTENT FOR DISPLAY. The <body> element holds the content we see in the display window on the web browser.-->
         <h1><strong>Game Analysis</strong></h1>
         <h2>Coprehensive Analysis of Therapy with Dr. Albert Krueger.</h2>
+        <p>This is a analysis of the <a href="https://itch.io/">itch.io</a> game called Therapy with Dr. Albert Krueger. This game follows the journey of a what a therapy session with Dr. Albert Krueger is like with three possible ending.</p>
         
+        <h2>Location</h2>
+        <p>Below is the location where all of the gameplay takes place at the Krueger Health Solutions Corporation.</p>
+        <div class="row">
+            <div class="column">
+                <img src="images/Location.png" alt="Corporation" width="546" height="351">
+                <div class="desc">Krueger Health Solutions Corporation</div>
+            </div>
+        </div>
+        <p>All of what we see in this corporation appears to be Dr. Krueger's office space with a desk, bookshelf, and some paintings on the walls. During the game Dr. Krueger describe the corporation as the largest leading multi-specialty medical groups in G2 district. He also tells about how his father created the corporation and he has since then taken it over as the CEO.</p>
         
-        <p>This website will compare the three most recent inaugural addresses which includes Trumps 2017 address, Bidens 2021 address and Trumps 2025 address. As well as the three earliest president addresses which includes Adams 1797, Washington 1789, and 1793 Washington address.</p>
-        <p>I chose to compare these to examine if there are similarities between earlier presidents, and recent presidents in the things they address. 
-        </p>
-        <p>I ran analysis which included antconc, and voyant word clouds. I noticed some things such as the wording change from older addresses to recent ones. The tone shifts from "the people" to "we the people". I find this pretty interesting and wonder if its just because of changing times vocabulary or if this means something more deeper. I also notice that alot of terminology such as "america", "americans", "united, "country, "people", etc are used throughout almost all of the presidential addresses no matter the time period. The addresses do also have their own unique features that each president presents in their own way as Biden highlights democracy, while Washington highlights oath. Below is detailed notes that I had taken when examining each of the analysis's that I ran and the word cloud images. I highlighted the most frequent phrases and words in each of the images, and wrote about my process when examining these.</p>
-        <figure>
-            <img src="images/Washington.png" width="1246" height="425"/>
-            <figcaption>Washington Addresses.</figcaption>
-        </figure>
-        <p> 
-            Above is the antconc analysis's for the presidential address made by Washington during 1789 & 1793. Some things I noticed in the 1789 address is they mention a few phrases that suggests a veey unitied country this includes.
-        </p>
+        <h2>Characters</h2>
+        <p>Below is the two characters that we encounter in this game. This includes Dr. Krueger who is leading the therapy session and Taylor Lee who is the playable character in the game.</p>
+        <div class="row">
+            <div class="column">
+                <img src="images/Albert.png" alt="Albert Krueger" width="245" height="281">
+                <div class="desc">Dr. Albert Kreuger</div>
+            </div>
+            <div class="column">
+                <img src="images/Taylor.png" alt="Taylor Lee" width="245" height="281">
+                <div class="desc">Taylor Lee</div>
+            </div>
+        </div>
+        <p><strong>About Dr. Albert Kreuger</strong></p>
         <ol>
-            <li>"my fellow citizens"</li>
-            <li>"of my country"</li>
-            <li>"of my fellow"</li>
-            <li>"of the united"</li>
-            <li>"by my country"</li>
+            <li>Head CEO of the Krueger Health Solutions Corporation.</li>
+            <li>Has a Phd in Marine Biology.</li>
+            <li>Born in district G2.</li>
+            <li>Took over the company after his father who started it.</li>
         </ol>
-        <p>These phrases are used very often in this particular address where each one is said about two times each throughout but they are very similar phrases as they are all used to reference the people of the united states, and the united states itself.</p>
-        <p>As for Washington's 1793 address the thing that stuck out the most too me was the archaism which shows how the language included more phrases such as "it shall" which is seen as more formal as speech was back then.</p>
-        <figure>
-            <img src="images/Washington1789.png" width="1086" height="593"/>
-            <figcaption>Washington Address 1789 Word Cloud.</figcaption>
-        </figure>
-        <p></body>
+        <p>During the gameplay Dr. Krueger walks Taylor through different sections of his therapy plan, answers calls, and more. His primary location is sitting at his desk which is the main visual component of this game. He is a very unpredictable and interesting character with definetely a twisted way of thinking.</p>
+        <p><strong>About Taylor Lee</strong></p>
+        <ol>
+            <li>19 Years old</li>
+            <li>Uses pronouns they/them.</li>
+            <li>Born in district G2.</li>
+            <li>College Student.</li>
+            <li>Does not like math.</li>
+        </ol>
+        <p>During gameplay Taylor Lee arrives at the corporation and is a participant in Dr.Kruegers therapy session where she plays minigames, tells about herself, and observers the things happening around her as she often questions the unsual occurences.</p>
+       
+        <h2>Objectives</h2>
+        <p>In this game there are a few different objectives such as minigames, and tests. These are reffered to as "sections" of the therapy process. These <strong>sections</strong> are listed below that make up the entire therapy session and overall gameplay.</p>
+        <p><strong>Sections of dream therapy session in order.</strong></p>
+        <ol>
+            <li>Simple Math Problems (Minigame).</li>
+            <li>Shell Game AKA Cups & Balls (Minigame).</li>
+            <li>Gateway to your heart (Q&amp;A).</li>
+            <li>The Rorschach Test.</li>
+            <li>Post Survey.</li>
+        </ol>
+        
+        <h3>Simple Math Problems (Minigame)</h3>
+        <p>This is a Minigame that they start with where Dr. Krueger shows math problems in the dialogue box and four cards with possible answers that can be chosen from. Minigame turns dark when one of the cards suddenly shows up bloodied. </p>
+        <p>Below is what the minigame looks like regularly. Alongside what the game looks like as it takes a twisted turn.</p>
+        <div class="row">
+            <div class="column">
+                <img src="images/Example.png" alt="Math Problems" width="410" height="263">
+                <div class="desc">Math Problem Minigame.</div>
+            </div>
+            <div class="column">
+                <img src="images/Blood.png" alt="Bloodied Card" width="410" height="220">
+                <div class="desc">Math Card Turns Bloodied.</div>
+            </div>
+        </div>
+        
+        <h3>Shell Game</h3>
+        <p>This is a Minigame that begins as the “second part” of the therapy session. This is where the screen shows three cups and puts a ball under one of the cups and mixes the cups up. The objective is to choose the cup that has the ball underneath it correctly.</p>
+        <p>Below is what the minigame looks like.</p>
+        <div class="row">
+            <div class="column">
+                <img src="images/Cup.png" alt="Cup Minigame" width="410" height="220">
+                <div class="desc">Shell Game with Eyeball.</div>
+            </div>
+        </div>
+        <h3>Gateway to Your Heart (Q&amp;A)</h3>
+        <p>This is apart of the session where Dr. Kruger asks a series of questions, and we are required to answer them. He refers to it as “the gateway to your heart” and says it will include ‘about me” questions. Taylor is not able to opt out of the questions and is offered information about the Dr in exchange for her information. This section is done with eyes closed but you are able to open your eyes after each of the questions if you would like.</p>
+        <p>Below is what it looks like when Taylors eyes are closed and they are asked if they would like to open them after they discuss the question.</p>
+        <div class="row">
+            <div class="column">
+                <img src="images/question.png" alt="Question and Answer" width="410" height="220">
+                <div class="desc">Eyes closed view during Q&amp;A.</div>
+            </div>
+        </div>
+        <h3>The Rorschach Test</h3>
+        <p>This is the fourth and final section of the session. This test is where you are shown a picture and asked what you see. It is a psychological test developed in 1921 to measure underlying thought disorder and examine a person's personality characteristics and emotional functioning. Shown a series of inkblots and asked to choose what you are seeing from the options provided. This test also turns unusual where answers and visuals become distorted.</p>
+        <p>Below is what the test looks like regularly. Alongside what the game looks like when it starts to become distorted.</p>
+        <div class="row">
+            <div class="column">
+                <img src="images/original.png" alt="Original Ink Test" width="410" height="263">
+                <div class="desc">Regular Rorschach Test.</div>
+            </div>
+            <div class="column">
+                <img src="images/distorted.png" alt="Distorted" width="410" height="263">
+                <div class="desc">Distorted Rorschach Test.</div>
+            </div>
+        </div>
+        <h3>Post Survey</h3>
+        <p>This is located towards the end of the gameplay where there is a survey that you are asked to rate your experience with the session. It shows a happy and sad face as the rating options but only the happy face is accepted as an answer.</p>
+        <p>Below is what the post survey looks like.</p>
+        <div class="row">
+            <div class="column">
+                <img src="images/survey.png" alt="Post Survey" width="410" height="220">
+                <div class="desc">Therapy Session Post Survey.</div>
+            </div>
+        </div>
+        <h3>Overall Analysis</h3>
+        <p>The music played in the game during breaks was a bit creepy and strange but definitely fit the vibe they were aiming for. There were lots of weird, creepy, and strange noises that made they game feel like it had more depth. The game visuals were very simple and easy to understand. I think that in the future if given the right tools and time the game could be developed more visually making the elements more 3-d. Or maybe even giving our character more of a body as Taylor is only displayed as a head on the screen. I think they can also add more visuals overall such as maybe moving to a new location as the gameplay takes place in the office of Dr. Krueger the entire time. </p>
+        <p>They also note that the game has three endings which include the bad ending, bad(true)ending, and good ending. I watched a gameplay of each of the endings, and below are details that occur during each ending.</p>
+        <p><strong>Ending One</strong>: You become a sacrifice to feed the Doctors children of G2 district. You get eaten. Yourself shows up in an after life like setting and tells you to try something different then what you originally tried to gain a different fate.</p>
+        <p><strong>Ending Two</strong>: You are asked and forced to be a dream eater, to build a better future for G2 district. A dream eater is described as being a loyal servant to Dr. Kreuger. </p>
+        <p><strong>Ending Three</strong>: In ending three you make a sort of connection with Dr. Krueger and he decides to let you go. As he finishes up he tells you he hopes to be in contact with you in the future. You survive this ending and are able to leave feeling as though that may have been a dream.</p>
+        <p>I received the Ending One but below I included screenshots from the <a href="https://www.youtube.com/watch?v=FgQ8D3JGqxE">Youtube Video</a> depicting each of the other endings.</p>
+        <div class="row">
+            <div class="column">
+                <img src="images/one.png" alt="Ending One" width="410" height="263">
+                <div class="desc">Ending One.</div>
+            </div>
+            <div class="column">
+                <img src="images/two.png" alt="Ending Two" width="410" height="263">
+                <div class="desc">Ending Two.</div>
+            </div>
+            <div class="column">
+                <img src="images/three.png" alt="Ending Three" width="410" height="263">
+                <div class="desc">Ending Three.</div>
+            </div>
+        </div>
+        <h3>Below is a Kumu network I made of the characters, locations, noises, minigames, and sections. Which were all encountered during gameplay.</h3>
+        <iframe src="https://embed.kumu.io/d8c22657b2ecacef94b030e9d5009fb4" width="940" height="600" frameborder="0"></iframe>
+    </body>
 </html>
